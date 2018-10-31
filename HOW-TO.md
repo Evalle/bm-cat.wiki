@@ -1,4 +1,3 @@
-# HOW-TO
 ## Prerequisites
 1. Generate SSL certificate for you host
 2. Add environment variables
